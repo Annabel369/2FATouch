@@ -20,7 +20,7 @@ def testar_com_ykman():
             print("Enviando sinal de aprovação via curl...")
             
             curl_res = subprocess.run(
-                ["curl", "-s", "http://192.168.100.49/aprovado?senha=R7m2k9Xq"],
+                ["curl", "-s", "http://192.168.0.100/aprovado?senha=SUA_SENHA_AQUI"],
                 capture_output=True,
                 text=True
             )
