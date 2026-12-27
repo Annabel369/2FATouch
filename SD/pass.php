@@ -1,11 +1,11 @@
 <?php
-$usuario = "creeper";
+$usuario = "USUARIO_PADRAO"; // TROQUE pelo seu usuario
 $senhaDigitada = "";
 $hashGerado = "";
 $linhaListPass = "";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST" && !empty($_POST["senha"])) {
-    $usuario = !empty($_POST["usuario"]) ? trim($_POST["usuario"]) : "creeper";
+    $usuario = !empty($_POST["usuario"]) ? trim($_POST["usuario"]) : "USUARIO_PADRAO";
     $senhaDigitada = $_POST["senha"];
     
     // Gera o Hash SHA-256 em letras minúsculas
