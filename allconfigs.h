@@ -60,17 +60,17 @@ int pcGPU = 0;
 int pcTemp = 0;
 // ------------------------------------------------
 // Configurações e Whitelist
-String cfgSSID = "Maria Cristina 4G";
-String cfgPASS = "1247bfam";
+String cfgSSID = "SUA_REDE_AQUI";
+String cfgPASS = "SUA_SENHA_AQUI";
 String cfgMODO = "REDE";
-String cfgIP = "192.168.100.";
-String cfgPIX = "810924f7-69b3-4116-8d8f-692e4a25c251"; // Pode ser CPF, E-mail ou Chave Aleatória
+String cfgIP = "192.168.0.100";
+String cfgPIX = "SUA_CHAVE_PIX_AQUI"; // Pode ser CPF, E-mail ou Chave Aleatória
 String cfgWiser =
-    "wise.com/pay/me/amauribuenodossantoss"; // Wiser banco de conversao de Moedas
+    "SEU_LINK_AQUI"; // Wiser banco de conversao de Moedas
 String dynamicWhitelist = "";
 String weatherApiKey =
-    "fff7ce772990b49a7efd6b1a6827c687"; // https://home.openweathermap.org/api_keys
-String city = "Bom Jesus dos Perdões, BR";
+    "SUA_CHAVE_AQUI"; // https://home.openweathermap.org/api_keys
+String city = "SUA_CIDADE_AQUI";
 
 char packetBuffer[255];
 struct TotpAccount {
